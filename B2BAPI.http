@@ -1,0 +1,6 @@
+@B2BAPI_HostAddress = http://localhost:5093
+
+GET {{B2BAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
